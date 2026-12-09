@@ -1,0 +1,219 @@
+<resources>
+    <style name="Base.Theme.DawningApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/roxo</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/roxo_claro</item>
+        <item name="colorOnPrimaryContainer">@color/roxo_texto</item>
+        <item name="colorSecondary">@color/roxo</item>
+        <item name="colorSecondaryContainer">@color/roxo_claro</item>
+        <item name="colorOnSecondaryContainer">@color/roxo_texto</item>
+        <item name="colorTertiary">@color/aviso</item>
+
+        <item name="colorError">@color/vermelho</item>
+        <item name="colorErrorContainer">@color/vermelho_claro</item>
+        <item name="colorOnErrorContainer">@color/vermelho_texto</item>
+
+        <item name="android:colorBackground">@color/fundo</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorSurfaceVariant">@color/superficie_2</item>
+        <item name="colorSurfaceContainerLow">@color/superficie</item>
+        <item name="colorSurfaceContainer">@color/superficie</item>
+        <item name="colorSurfaceContainerHigh">@color/superficie</item>
+        <item name="colorSurfaceContainerHighest">@color/superficie_2</item>
+        <item name="colorOnSurface">@color/texto</item>
+        <item name="colorOnSurfaceVariant">@color/cinza</item>
+        <item name="colorOutline">@color/borda</item>
+        <item name="colorOutlineVariant">@color/borda</item>
+
+        <item name="android:statusBarColor">@color/fundo</item>
+        <item name="android:navigationBarColor">@color/superficie</item>
+        <item name="android:windowLightStatusBar">@bool/barra_clara</item>
+        <item name="android:textColorHint">@color/placeholder</item>
+
+        <!-- Tipografia Dawning (Poppins) em todo o app -->
+        <item name="android:fontFamily">@font/poppins</item>
+        <item name="fontFamily">@font/poppins</item>
+
+        <!-- Cantos arredondados mais suaves -->
+        <item name="shapeAppearanceSmallComponent">@style/Dawning.Shape.Pequeno</item>
+        <item name="shapeAppearanceMediumComponent">@style/Dawning.Shape.Medio</item>
+        <item name="shapeAppearanceCornerSmall">@style/Dawning.Shape.Pequeno</item>
+        <item name="shapeAppearanceCornerMedium">@style/Dawning.Shape.Medio</item>
+        <item name="shapeAppearanceCornerLarge">@style/Dawning.Shape.Grande</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Dawning.Shape.ExtraGrande</item>
+
+        <!-- Diálogos e painéis -->
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Dawning.BottomSheet</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Dawning.Dialogo</item>
+        <item name="materialCalendarTheme">@style/ThemeOverlay.Dawning.Calendario</item>
+        <item name="materialTimePickerTheme">@style/ThemeOverlay.Dawning.Horario</item>
+        <item name="snackbarStyle">@style/Dawning.Snackbar</item>
+    </style>
+
+    <style name="Theme.DawningApp" parent="Base.Theme.DawningApp" />
+
+    <!-- Formas -->
+    <style name="Dawning.Shape.Pequeno" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="Dawning.Shape.Medio" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="Dawning.Shape.Grande" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">22dp</item>
+    </style>
+    <style name="Dawning.Shape.ExtraGrande" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+    <style name="Dawning.Shape.Folha" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+    <style name="Dawning.Shape.Pilula" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Painel inferior (formulários de criação) -->
+    <style name="ThemeOverlay.Dawning.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Dawning.BottomSheet</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="android:navigationBarColor">@color/superficie</item>
+    </style>
+    <style name="Dawning.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/superficie</item>
+        <item name="shapeAppearance">@style/Dawning.Shape.Folha</item>
+    </style>
+
+    <!-- Diálogos -->
+    <style name="ThemeOverlay.Dawning.Dialogo" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorSurfaceContainerHigh">@color/superficie</item>
+        <item name="shapeAppearanceOverlay">@style/Dawning.Shape.ExtraGrande</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Dawning.Dialogo.Titulo</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Dawning.Dialogo.Botao</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Dawning.Dialogo.Botao.Neutro</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Dawning.Dialogo.Botao.Neutro</item>
+    </style>
+    <style name="Dawning.Dialogo.Titulo" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+        <item name="fontFamily">@font/poppins_bold</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+    <style name="Dawning.Dialogo.Botao" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/roxo_texto</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+    <style name="Dawning.Dialogo.Botao.Neutro">
+        <item name="android:textColor">@color/cinza</item>
+    </style>
+
+    <!-- Seletores de data e hora -->
+    <style name="ThemeOverlay.Dawning.Calendario" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorSurfaceContainerHigh">@color/superficie</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Dawning.Shape.ExtraGrande</item>
+    </style>
+    <style name="ThemeOverlay.Dawning.Horario" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorSurfaceContainerHigh">@color/superficie</item>
+        <item name="colorSurfaceContainerHighest">@color/superficie_2</item>
+    </style>
+
+    <style name="Dawning.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="shapeAppearance">@style/Dawning.Shape.Pequeno</item>
+    </style>
+
+    <!-- Componentes dos formulários -->
+    <style name="Dawning.Campo" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeColor">@color/selector_borda_campo</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxBackgroundColor">@color/superficie_2</item>
+        <item name="hintTextColor">@color/roxo_texto</item>
+        <item name="android:textColorHint">@color/placeholder</item>
+        <item name="android:layout_marginTop">12dp</item>
+    </style>
+
+    <style name="Dawning.Rotulo" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">20dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/cinza</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+
+    <style name="Dawning.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/selector_chip_fundo</item>
+        <item name="chipStrokeColor">@color/selector_chip_borda</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/selector_chip_texto</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipIconVisible">true</item>
+        <item name="shapeAppearanceOverlay">@style/Dawning.Shape.Pilula</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="chipMinHeight">38dp</item>
+        <item name="ensureMinTouchTargetSize">false</item>
+    </style>
+
+    <style name="Dawning.Chip.Dia">
+        <item name="chipMinHeight">42dp</item>
+        <item name="chipStartPadding">0dp</item>
+        <item name="chipEndPadding">0dp</item>
+        <item name="textStartPadding">0dp</item>
+        <item name="textEndPadding">0dp</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Dawning.CartaoSeletor" parent="">
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_campo_seletor</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+
+    <style name="Dawning.BotaoPrincipal" parent="Widget.Material3.Button">
+        <item name="android:layout_height">56dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="backgroundTint">@color/roxo</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <style name="Dawning.BotaoSegmento" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:textColor">@color/selector_chip_texto</item>
+        <item name="backgroundTint">@color/selector_chip_fundo</item>
+        <item name="strokeColor">@color/selector_chip_borda</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="iconTint">@color/selector_chip_texto</item>
+    </style>
+</resources>

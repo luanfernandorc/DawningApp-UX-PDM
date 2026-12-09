@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/fundo">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txtTituloCalendario"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Calendário"
+                    android:textColor="@color/texto"
+                    android:textSize="27sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/btnPesquisarEvento"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:gravity="center"
+                    android:text="⌕"
+                    android:textColor="@color/texto"
+                    android:textSize="27sp"
+                    android:contentDescription="Pesquisar eventos"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <TextView
+                    android:id="@+id/btnAdicionarEvento"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:gravity="center"
+                    android:text="+"
+                    android:textColor="@color/roxo_texto"
+                    android:textSize="28sp"
+                    android:contentDescription="Adicionar evento"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/grupoVisaoCalendario"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnVisaoMes"
+                    style="@style/Dawning.BotaoSegmento"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="Mês" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnVisaoSemana"
+                    style="@style/Dawning.BotaoSegmento"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="Semana" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btnMesAnterior"
+                    android:layout_width="36dp"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:text="‹"
+                    android:textColor="@color/texto"
+                    android:textSize="27sp"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:paddingStart="4dp">
+
+                    <TextView
+                        android:id="@+id/txtMesAno"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Novembro 2026"
+                        android:textColor="@color/texto"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txtSubtituloMes"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Selecione um dia para ver seus eventos"
+                        android:textColor="@color/cinza"
+                        android:textSize="10sp" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btnIrHojeCalendario"
+                    android:layout_width="48dp"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:text="Hoje"
+                    android:textColor="@color/roxo_texto"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <TextView
+                    android:id="@+id/btnProximoMes"
+                    android:layout_width="36dp"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:text="›"
+                    android:textColor="@color/texto"
+                    android:textSize="27sp"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/cardCalendarioMensal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_dawning"
+                android:orientation="vertical"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp">
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="28dp"
+                    android:columnCount="7"
+                    android:rowCount="1">
+
+                    <TextView
+                        android:id="@+id/rotuloDia1"
+                        style="@style/CalendarioDia"
+                        android:text="D"
+                        android:textColor="@color/cinza" />
+
+                    <TextView
+                        android:id="@+id/rotuloDia2"
+                        style="@style/CalendarioDia"
+                        android:text="S"
+                        android:textColor="@color/cinza" />
+
+                    <TextView
+                        android:id="@+id/rotuloDia3"
+                        style="@style/CalendarioDia"
+                        android:text="T"
+                        android:textColor="@color/cinza" />
+
+                    <TextView
+                        android:id="@+id/rotuloDia4"
+                        style="@style/CalendarioDia"
+                        android:text="Q"
+                        android:textColor="@color/cinza" />
+
+                    <TextView
+                        android:id="@+id/rotuloDia5"
+                        style="@style/CalendarioDia"
+                        android:text="Q"
+                        android:textColor="@color/cinza" />
+
+                    <TextView
+                        android:id="@+id/rotuloDia6"
+                        style="@style/CalendarioDia"
+                        android:text="S"
+                        android:textColor="@color/cinza" />
+
+                    <TextView
+                        android:id="@+id/rotuloDia7"
+                        style="@style/CalendarioDia"
+                        android:text="S"
+                        android:textColor="@color/cinza" />
+
+                </GridLayout>
+
+                <GridLayout
+                    android:id="@+id/gridDiasCalendario"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="7"
+                    android:rowCount="6" />
+
+            </LinearLayout>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="16dp"
+                android:fillViewport="false"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/legendaTarefas"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="12dp"
+                        android:text="● Tarefa"
+                        android:textColor="@color/roxo_texto"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/legendaEventos"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="12dp"
+                        android:text="● Evento"
+                        android:textColor="@color/sucesso"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/legendaAnotacoes"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="12dp"
+                        android:text="● Anotação"
+                        android:textColor="@color/aviso"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/legendaLembretes"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="● Lembrete"
+                        android:textColor="@color/vermelho"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <LinearLayout
+                android:id="@+id/cardDiaSelecionado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_dawning"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:background="@drawable/bg_icone_calendario"
+                        android:gravity="center"
+                        android:text="▦"
+                        android:textColor="@color/roxo_texto"
+                        android:textSize="20sp" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:paddingStart="10dp">
+
+                        <TextView
+                            android:id="@+id/txtDataSelecionada"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="24 de novembro de 2026"
+                            android:textColor="@color/texto"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/txtDiaSemanaSelecionado"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:text="Terça-feira"
+                            android:textColor="@color/cinza"
+                            android:textSize="13sp" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/btnAdicionarEventoDia"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:gravity="center"
+                        android:text="+"
+                        android:textColor="@color/roxo_texto"
+                        android:textSize="24sp"
+                        android:contentDescription="Adicionar evento neste dia"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="14dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@color/borda" />
+
+                <TextView
+                    android:id="@+id/txtTituloEventosDia"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Eventos deste dia"
+                    android:textColor="@color/texto"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtSemEventos"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Nenhum evento cadastrado para este dia."
+                    android:textColor="@color/cinza"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:id="@+id/listaEventosDia"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="vertical" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/menuInferiorCalendario"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@color/superficie"
+        android:elevation="8dp">
+
+        <TextView
+            android:id="@+id/navInicio"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Início"
+            android:drawableTop="@drawable/ic_nav_inicio"
+            android:drawablePadding="2dp"
+            android:drawableTint="@color/cinza"
+            android:textColor="@color/cinza"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/navRotina"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Rotina"
+            android:drawableTop="@drawable/ic_nav_rotina"
+            android:drawablePadding="2dp"
+            android:drawableTint="@color/cinza"
+            android:textColor="@color/cinza"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/navCalendario"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Calendário"
+            android:drawableTop="@drawable/ic_nav_calendario"
+            android:drawablePadding="2dp"
+            android:drawableTint="@color/roxo_texto"
+            android:textColor="@color/roxo_texto"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/navConfiguracoes"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Config."
+            android:drawableTop="@drawable/ic_nav_config"
+            android:drawablePadding="2dp"
+            android:drawableTint="@color/cinza"
+            android:textColor="@color/cinza"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Ir para Configurações" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/fundo">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Configurações"
+                android:textColor="@color/texto"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Personalize os lembretes do seu Dawning."
+                android:textColor="@color/cinza"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:text="NOTIFICAÇÕES"
+                android:textColor="@color/roxo_texto"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_card_dawning"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchNotificacoesRotina"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Lembretes da rotina"
+                    android:textColor="@color/texto"
+                    android:textSize="15sp"
+                    app:buttonTint="@color/roxo" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="3dp"
+                    android:layout_marginBottom="18dp"
+                    android:text="Avisar quando chegar o horário das atividades recorrentes."
+                    android:textColor="@color/cinza"
+                    android:textSize="13sp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/borda" />
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchNotificacoesEventos"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Lembretes do calendário"
+                    android:textColor="@color/texto"
+                    android:textSize="15sp"
+                    app:buttonTint="@color/roxo" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="3dp"
+                    android:layout_marginBottom="18dp"
+                    android:text="Avisar antes dos compromissos que possuem antecedência configurada."
+                    android:textColor="@color/cinza"
+                    android:textSize="13sp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/borda" />
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchSomNotificacoes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Som das notificações"
+                    android:textColor="@color/texto"
+                    android:textSize="15sp"
+                    app:buttonTint="@color/roxo" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="3dp"
+                    android:text="Quando desativado, os lembretes serão silenciosos."
+                    android:textColor="@color/cinza"
+                    android:textSize="13sp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="18dp"
+                    android:background="@color/borda" />
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchAtrasadas"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Alertar atividades atrasadas"
+                    android:textColor="@color/texto"
+                    android:textSize="15sp"
+                    app:buttonTint="@color/roxo" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="3dp"
+                    android:text="Avisar 30 minutos depois do horário se a atividade não for concluída."
+                    android:textColor="@color/cinza"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="26dp"
+                android:text="PERMISSÃO DO ANDROID"
+                android:textColor="@color/roxo_texto"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_card_dawning"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/txtStatusPermissao"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Verificando permissão..."
+                    android:textColor="@color/texto"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/btnPermissaoNotificacoes"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/bg_botao_dawning"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:text="Solicitar permissão de notificações"
+                    android:textColor="@color/white"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="20dp"
+                android:text="Observação: os lembretes do calendário são agendados conforme os minutos de antecedência definidos em cada compromisso. O Android pode aplicar restrições de economia de bateria ao horário de entrega."
+                android:textColor="@color/cinza"
+                android:textSize="13sp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="PERSONALIZAÇÃO" android:textColor="@color/roxo_texto" android:textSize="13sp" android:textStyle="bold" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_card_dawning" android:orientation="vertical" android:padding="16dp">
+                <androidx.appcompat.widget.SwitchCompat android:id="@+id/switchTemaEscuro" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tema escuro" android:textColor="@color/texto" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Primeiro dia da semana" android:textColor="@color/texto" android:textStyle="bold" />
+                <Spinner android:id="@+id/spinnerPrimeiroDia" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Visão padrão do calendário" android:textColor="@color/texto" android:textStyle="bold" />
+                <Spinner android:id="@+id/spinnerVisaoCalendario" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Categorias visíveis no calendário" android:textColor="@color/texto" android:textStyle="bold" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@+id/filtroTarefa" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tarefas" android:textColor="@color/texto" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@+id/filtroEvento" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Eventos" android:textColor="@color/texto" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@+id/filtroAnotacao" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Anotações" android:textColor="@color/texto" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@+id/filtroLembrete" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lembretes" android:textColor="@color/texto" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="DADOS E PRIVACIDADE" android:textColor="@color/roxo_texto" android:textSize="13sp" android:textStyle="bold" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_card_dawning" android:orientation="vertical" android:padding="16dp">
+                <TextView android:id="@+id/btnExportarDados" android:layout_width="match_parent" android:layout_height="46dp" android:background="@drawable/bg_botao_dawning" android:gravity="center" android:text="Exportar backup" android:textColor="@color/white" android:textStyle="bold" android:clickable="true" android:focusable="true" />
+                <TextView android:id="@+id/btnImportarDados" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="10dp" android:background="@drawable/bg_botao_dawning" android:gravity="center" android:text="Importar backup" android:textColor="@color/white" android:textStyle="bold" android:clickable="true" android:focusable="true" />
+                <TextView android:id="@+id/btnApagarDados" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="10dp" android:background="@drawable/bg_card_dawning" android:gravity="center" android:text="Apagar todos os dados" android:textColor="@color/vermelho_texto" android:textStyle="bold" android:clickable="true" android:focusable="true" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="SOBRE O DAWNING" android:textColor="@color/roxo_texto" android:textSize="13sp" android:textStyle="bold" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:layout_marginBottom="24dp" android:background="@drawable/bg_card_dawning" android:orientation="vertical" android:padding="16dp">
+                <TextView android:id="@+id/txtSobreApp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dawning App\nOrganização de rotina, tarefas e compromissos.\nProjeto acadêmico — IFNMG." android:textColor="@color/texto" android:textSize="14sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@color/superficie"
+        android:elevation="8dp">
+
+        <TextView
+            android:id="@+id/navInicio"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Início"
+            android:drawableTop="@drawable/ic_nav_inicio"
+            android:drawablePadding="2dp"
+            android:drawableTint="@color/cinza"
+            android:textColor="@color/cinza"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/navRotina"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Rotina"
+            android:drawableTop="@drawable/ic_nav_rotina"
+            android:drawablePadding="2dp"
+            android:drawableTint="@color/cinza"
+            android:textColor="@color/cinza"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/navCalendario"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Calendário"
+            android:drawableTop="@drawable/ic_nav_calendario"
+            android:drawablePadding="2dp"
+            android:drawableTint="@color/cinza"
+            android:textColor="@color/cinza"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/navConfiguracoes"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Config."
+            android:drawableTop="@drawable/ic_nav_config"
+            android:drawablePadding="2dp"
+            android:drawableTint="@color/roxo_texto"
+            android:textColor="@color/roxo_texto"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+</LinearLayout>

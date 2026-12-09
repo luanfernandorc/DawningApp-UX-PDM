@@ -1,0 +1,21 @@
+<resources>
+    <color name="fundo">#15121D</color>
+    <color name="superficie">#211C2B</color>
+    <color name="superficie_2">#2C2638</color>
+    <color name="borda">#40384F</color>
+    <color name="texto">#F4F0FA</color>
+    <color name="cinza">#B9B0C8</color>
+    <color name="placeholder">#938AA2</color>
+    <color name="texto_concluida">#A69CB5</color>
+    <color name="roxo_texto">#C4A7FF</color>
+    <color name="roxo_claro">#382B50</color>
+    <color name="roxo_borda">#594575</color>
+    <color name="vermelho_claro">#38252B</color>
+    <color name="vermelho_texto">#FFB4AB</color>
+    <color name="vermelho_borda">#704047</color>
+    <color name="branco_suave">#D9FFFFFF</color>
+    <color name="botao_neutro">#F4F0FA</color>
+    <color name="botao_neutro_hover">#DCD4E8</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="roxo">#7C3AED</color>
+    <color name="roxo_hover">#6D28D9</color>
+    <color name="roxo_texto">#6D28D9</color>
+    <color name="roxo_claro">#F3E8FF</color>
+    <color name="roxo_borda">#DDD0FF</color>
+
+    <color name="vermelho">#DC2626</color>
+    <color name="vermelho_hover">#B91C1C</color>
+    <color name="vermelho_texto">#B91C1C</color>
+    <color name="vermelho_claro">#FEF2F2</color>
+    <color name="vermelho_borda">#FECACA</color>
+
+    <color name="sucesso">#16A34A</color>
+    <color name="aviso">#D97706</color>
+
+    <color name="fundo">#F6F5FA</color>
+    <color name="superficie">#FFFFFF</color>
+    <color name="superficie_2">#F3F1F9</color>
+    <color name="borda">#E5E1EE</color>
+    <color name="texto">#1C1630</color>
+    <color name="cinza">#5A5370</color>
+    <color name="placeholder">#9A94AB</color>
+    <color name="texto_concluida">#6F6985</color>
+    <color name="botao_neutro">#1C1630</color>
+    <color name="botao_neutro_hover">#3A3250</color>
+    <color name="branco_suave">#D9FFFFFF</color>
+
+    <color name="cabecalho_inicio">#6D28D9</color>
+    <color name="cabecalho_meio">#7C3AED</color>
+    <color name="cabecalho_fim">#9B6CF5</color>
+    <color name="prioridade_baixa">#16A34A</color>
+    <color name="prioridade_media">#D97706</color>
+    <color name="prioridade_alta">#DC2626</color>
+    <color name="icone_fundo">#3B0F8C</color>
+</resources>
